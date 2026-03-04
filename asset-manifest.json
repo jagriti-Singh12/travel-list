@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/travel-list/static/css/main.ae57f9bb.css",
+    "main.js": "/travel-list/static/js/main.bca5d0a4.js",
+    "index.html": "/travel-list/index.html",
+    "main.ae57f9bb.css.map": "/travel-list/static/css/main.ae57f9bb.css.map",
+    "main.bca5d0a4.js.map": "/travel-list/static/js/main.bca5d0a4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ae57f9bb.css",
+    "static/js/main.bca5d0a4.js"
+  ]
+}
